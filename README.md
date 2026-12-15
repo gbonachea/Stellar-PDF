@@ -4,6 +4,8 @@ Visor de documentos PDF nativo para GNU/Linux, desarrollado en **C++17** y **Qt 
 
 La interfaz busca replicar la distribución visual del visor PDF integrado en Google Chrome/Chromium: barra superior oscura, panel lateral de miniaturas/marcadores y área central continua con páginas blancas sobre fondo gris.
 
+<img width="1919" height="1034" alt="SPDF" src="https://github.com/user-attachments/assets/1ee32b74-535b-46a0-a62e-eeda83551bb0" />
+
 ---
 
 ## 1. Funcionalidades implementadas
