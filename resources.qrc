@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/components/FlatButton.qml</file>
+        <file>qml/components/DarkMenuItem.qml</file>
+        <file>qml/components/TopBar.qml</file>
+        <file>qml/components/Sidebar.qml</file>
+        <file>qml/components/Thumbnail.qml</file>
+        <file>qml/components/PdfViewer.qml</file>
+        <file>qml/components/TwoPageView.qml</file>
+        <file>qml/components/SpreadPage.qml</file>
+        <file>qml/components/StellarMultiPageView.qml</file>
+        <file>qml/components/AnnotationOverlay.qml</file>
+        <file>qml/components/DrawingPanel.qml</file>
+        <file>qml/components/TextSelectionTools.qml</file>
+        <file>qml/components/SearchBar.qml</file>
+        <file>qml/components/ZoomControls.qml</file>
+        <file>assets/icons/stellarpdf.png</file>
+        <file>assets/icons/back.png</file>
+        <file>assets/icons/forward.png</file>
+        <file>assets/icons/open.png</file>
+        <file>assets/icons/buscar.png</file>
+        <file>assets/icons/imprimir.png</file>
+        <file>assets/icons/ajustar.png</file>
+        <file>assets/icons/ajustes.png</file>
+        <file>assets/icons/guardar.png</file>
+        <file>assets/icons/panel.png</file>
+        <file>assets/icons/girar.png</file>
+        <file>assets/icons/plus.svg</file>
+        <file>assets/icons/minus.svg</file>
+        <file>assets/icons/draw.svg</file>
+        <file>assets/icons/text.svg</file>
+        <file>assets/icons/undo.svg</file>
+        <file>assets/icons/redo.svg</file>
+        <file>assets/icons/fit_width.svg</file>
+        <file>assets/icons/fit_page.svg</file>
+        <file>assets/icons/close.svg</file>
+        <file>assets/icons/thumbnails.svg</file>
+        <file>assets/icons/bookmarks.svg</file>
+        <file>assets/icons/up.svg</file>
+        <file>assets/icons/down.svg</file>
+    </qresource>
+</RCC>

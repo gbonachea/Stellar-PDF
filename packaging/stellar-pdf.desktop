@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Stellar PDF
+GenericName=PDF Viewer
+Comment=Visor de PDF nativo basado en Qt 6
+Exec=StellarPDF %F
+Icon=stellar-pdf
+Terminal=false
+Categories=Office;Viewer;Graphics;
+MimeType=application/pdf;
+StartupNotify=true
